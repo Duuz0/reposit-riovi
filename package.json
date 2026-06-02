@@ -1,0 +1,24 @@
+{
+  "name": "reposit-riovi",
+  "version": "1.0.0",
+  "description": "\"# reposit-riovi\" \r \"# reposit-riovi\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Duuz0/reposit-riovi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Duuz0/reposit-riovi/issues"
+  },
+  "homepage": "https://github.com/Duuz0/reposit-riovi#readme",
+  "devDependencies": {
+    "git-commit-msg-linter": "^5.0.8"
+  }
+}
